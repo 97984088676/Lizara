@@ -26,190 +26,51 @@ body{
 }
 
 
-/* RESPONSIVIDADE PARA CELULARES */
-@media screen and (max-width: 767px) {
+/* Responsividade para iPhone 8 */
+@media screen and (max-width: 375px) {
 
-    /* Cabeçalho */
-    .cabeçalho {
-        padding: 0;
+    html,
+    body {
         width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
     }
 
-    .container__imagem {
-        padding: 0.6em;
+    * {
+        box-sizing: border-box;
     }
 
-    .lista-menu {
-        width: 75vw;
-        z-index: 10;
+    img {
+        max-width: 100%;
+        height: auto;
     }
 
-    /* Banner */
-    .banner {
-        padding: 2em 1em;
-    }
-
-    .banner__titulo {
-        font-size: 20px;
-        line-height: 1.4;
-    }
-
-    .banner__texto {
-        font-size: 14px;
-        line-height: 1.5;
-    }
-
-    .banner__pesquisa {
+    .cabeçalho,
+    .banner,
+    .carrossel,
+    .tópicos,
+    .contato,
+    .rodapé {
         width: 100%;
-        font-size: 14px;
-    }
-
-    .banner__pesquisa::placeholder {
-        font-size: 12px;
-        background-position: 0.5em center;
-    }
-
-    /* Carrossel */
-    .carrossel__titulo {
-        font-size: 17px;
-    }
-
-    .carrossel__container {
-        display: flex;
-        flex-direction: column;
-        margin: 0;
-        gap: 1em;
+        max-width: 100%;
     }
 
     .swiper {
         width: 100%;
+        max-width: 100%;
+        overflow: hidden;
     }
 
-    .swiper-slide img {
-        width: 100%;
-        height: 220px;
-        object-fit: contain;
-    }
-
-    .swiper-button-prev,
-    .swiper-button-next {
-        display: none;
-    }
-
-    /* Cards */
     .card {
-        width: calc(100% - 2em);
-        margin: 1em auto;
-        padding: 1em;
+        width: 100%;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .card__descrição {
-        display: flex;
-        align-items: center;
-        gap: 0.5em;
-    }
-
-    .descrição {
-        flex: 1;
-        min-width: 0;
-    }
-
-    .descrição__titulo {
-        font-size: 13px;
-        line-height: 1.4;
-    }
-
-    .descrição__titulo-kit {
-        font-size: 19px;
-    }
-
-    .descrição__texto {
-        font-size: 13px;
-        line-height: 1.6;
-    }
-
-    .descrição__imagem {
-        width: 100px;
-        max-width: 35%;
-        height: auto;
-        object-fit: contain;
-    }
-
-    .imagem-kit-thamynne {
-        width: 100px;
-        max-width: 35%;
-    }
-
-    .card__botões {
-        align-items: center;
-        gap: 0.5em;
-    }
-
-    .botões__item {
-        margin: 0 0.3em;
-    }
-
-    .botões__imagem {
-        width: 22px;
-    }
-
-    .botões__ancora {
-        padding: 0.9em 1em;
-        font-size: 12px;
-        white-space: nowrap;
-    }
-
-    /* Tópicos */
-    .tópicos {
-        padding: 1.5em 0.5em;
-    }
-
-    .tópicos__titulo {
-        font-size: 16px;
-        line-height: 1.5;
-    }
-
-    .tópicos__lista {
-        gap: 0.5em;
-    }
-
-    .tópicos__item {
-        margin: 0.5em 0.2em;
-    }
-
-    .tópicos__link {
-        display: block;
-        padding: 0.8em;
-        font-size: 12px;
-    }
-
-    /* Contato */
-    .contato {
-        padding: 1.5em 1em;
-    }
-
-    .contato__titulo {
-        font-size: 19px;
-        line-height: 1.4;
-    }
-
-    .contato__texto {
-        font-size: 14px;
-        line-height: 1.5;
-    }
-
-    .contato__email {
-        width: 100%;
-        font-size: 14px;
-    }
-
-    /* Rodapé */
-    .rodapé {
-        padding: 1.5em 1em;
-    }
-
-    .rodapé__titulo {
-        font-size: 20px;
+        max-width: 100%;
+        flex-wrap: wrap;
     }
 }
 
